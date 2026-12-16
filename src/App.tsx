@@ -218,7 +218,7 @@ function App() {
         <div className="header-inner">
           <a className="brand" href="#home" aria-label="Nancy, back to top">
             <span className="brand-mark">N.</span>
-            <span className="brand-name">Nancy<span className="brand-period">.</span></span>
+            <span className="brand-name">Nancy<span className="brand-period"></span></span>
           </a>
           <button
             className="menu-toggle"
@@ -284,7 +284,7 @@ function App() {
             <div className="card-orbit orbit-one" />
             <div className="card-orbit orbit-two" />
             <div className="hero-card-top"><span>PROFILE / 2026</span><span className="tiny-star">✳</span></div>
-            <div className="hero-avatar" aria-hidden="true">N<span>.</span></div>
+            <div className="hero-avatar" aria-hidden="true">N<span></span></div>
             <p className="hero-card-label">CURIOUS BY NATURE</p>
             <h2>Building at the<br /><span>intersection of</span><br />data &amp; technology.</h2>
             <div className="hero-card-bottom">
@@ -338,7 +338,7 @@ function App() {
         <section className="education-section" id="education" aria-labelledby="education-title">
           <div className="section-wrap">
             <div className="section-heading section-heading-row">
-              <div><p className="eyebrow">02 / THE FOUNDATION</p><h2 id="education-title">Education<span>.</span></h2></div>
+              <div><p className="eyebrow">02 / THE FOUNDATION</p><h2 id="education-title">Education<span></span></h2></div>
               <p className="section-intro">A foundation in computer science, sharpened by a focus on data.</p>
             </div>
             <div className="education-grid">
@@ -349,7 +349,7 @@ function App() {
                 <p className="school-name">Hindu College of Engineering</p>
                 <p className="school-detail">DCRUST University</p>
                 <div className="score-row"><span>CGPA</span><strong>7.93 <small>/ 10</small></strong></div>
-                <div className="minor-row"><span>Minor specialization</span><span>Data Science <b>8.93 CGPA</b></span></div>
+                <div className="minor-row"><span>Minor specialization</span><span>Data Science <b>8.9 4CGPA</b></span></div>
               </article>
               <div className="school-list">
                 <article className="school-card">
@@ -371,7 +371,7 @@ function App() {
 
         <section className="section-wrap skills-section" id="skills" aria-labelledby="skills-title">
           <div className="section-heading section-heading-row">
-            <div><p className="eyebrow">03 / MY TOOLKIT</p><h2 id="skills-title">Skills<span>.</span></h2></div>
+            <div><p className="eyebrow">03 / MY TOOLKIT</p><h2 id="skills-title">Skills<span></span></h2></div>
             <p className="section-intro">Tools I use to explore an idea, find the signal, and make something useful.</p>
           </div>
           <div className="skills-grid">
@@ -390,7 +390,7 @@ function App() {
         <section className="projects-section" id="projects" aria-labelledby="projects-title">
           <div className="section-wrap">
             <div className="section-heading section-heading-row">
-              <div><p className="eyebrow">04 / SELECTED WORK</p><h2 id="projects-title">Featured work<span>.</span></h2></div>
+              <div><p className="eyebrow">04 / SELECTED WORK</p><h2 id="projects-title">Featured work<span></span></h2></div>
               <p className="section-intro">A selection of software, data, and AI projects.</p>
             </div>
             <div className="project-list">
@@ -441,7 +441,7 @@ function App() {
 
         <section className="section-wrap experience-section" id="experience" aria-labelledby="experience-title">
           <div className="section-heading section-heading-row">
-            <div><p className="eyebrow">05 / WHERE I’VE BEEN</p><h2 id="experience-title">Experience<span>.</span></h2></div>
+            <div><p className="eyebrow">05 / WHERE I’VE BEEN</p><h2 id="experience-title">Experience<span></span></h2></div>
             <p className="section-intro">Learning by building, collaborating, and putting ideas into practice.</p>
           </div>
           <div className="experience-list">
@@ -482,7 +482,7 @@ function App() {
         <section className="certifications-section" id="achievements" aria-labelledby="achievements-title">
           <div className="section-wrap">
             <div className="section-heading section-heading-row">
-              <div><p className="eyebrow">06 / LEARNING &amp; RECOGNITION</p><h2 id="achievements-title">Achievements<span>.</span></h2></div>
+              <div><p className="eyebrow">06 / LEARNING &amp; RECOGNITION</p><h2 id="achievements-title">Achievements<span></span></h2></div>
               <p className="section-intro">Course certificates, training completions, and participation achievements across software, data, and AI.</p>
             </div>
             <div className="credential-grid">
